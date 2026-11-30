@@ -1,0 +1,9 @@
+project: savantenvs/gStore
+target: sparql_query
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sparql_query/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sparql_query
+    libfuzzer: true
+    timeout: 10

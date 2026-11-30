@@ -1,0 +1,9 @@
+project: savantenvs/gStore
+target: http_body
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/http_body/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_http_body
+    libfuzzer: true
+    timeout: 10

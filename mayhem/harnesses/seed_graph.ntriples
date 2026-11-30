@@ -1,0 +1,69 @@
+<root>	<name>	"Bookug Lobert"	.
+<root>	<contain>	<node0>	.
+<root>	<contain>	<node1>	.
+<root>	<contain>	<node2>	.
+<root>	<contain>	<node3>	.
+<root>	<contain>	<node4>	.
+<node1>	<own>	<point0>	.
+<node1>	<own>	<point1>	.
+<node2>	<own>	<point2>	.
+<node2>	<own>	<point3>	.
+<node2>	<own>	<point4>	.
+<node3>	<own>	<point5>	.
+<node4>	<own>	<point6>	.
+<node4>	<own>	<point7>	.
+<point0>	<from>	<point1>	.
+<point1>	<to>	<point2>	.
+<point1>	<from>	<point3>	.
+<point4>	<similar>	<point5>	.
+<point5>	<inherit>	<point6>	.
+<point3>	<close>	<point7>	.
+<point6>	<close>	<point7>	.
+<point7>	<name>	"sadhjb wdhcbd sdcjhdsjkc1"	.
+<point1>	<name>	"sbsb 12.879"	.
+<point5>	<name>	"tobe NO1."	.
+<point0>	<nick>	"Bookug Lobert"	.
+<http://example/alice>	<http://xmlns.com/foaf/0.1/givenName> 	"Alice" .
+<http://example/alice>	<http://xmlns.com/foaf/0.1/familyName> 	"Smith" .
+<http://example/alice>	<http://xmlns.com/foaf/0.1/mbox>       <mailto:alice@example.com> .
+<http://example/alice>	<http://xmlns.com/foaf/0.1/mbox>       <mailto:alice@work.example> .
+<http://example/alice>	<http://xmlns.com/foaf/0.1/salary>		"2500"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example/alice>	<http://xmlns.com/foaf/0.1/height>		"161.5"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example/alice>	<http://xmlns.com/foaf/0.1/knows>		<http://example/david> .
+<http://example/alice>	<http://xmlns.com/foaf/0.1/knows>		<http://example/bob> .
+
+<http://example/bob>	<http://xmlns.com/foaf/0.1/givenName> 	"Bob" .
+<http://example/bob>	<http://xmlns.com/foaf/0.1/familyName> 	"Jones" .
+<http://example/bob>	<http://xmlns.com/foaf/0.1/mbox>       <mailto:bob.Jones@example.com> .
+<http://example/bob>	<http://xmlns.com/foaf/0.1/salary>		"5000"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example/bob>	<http://xmlns.com/foaf/0.1/height>		"171.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example/bob>	<http://xmlns.com/foaf/0.1/knows>		<http://example/alice> .
+<http://example/bob>	<http://xmlns.com/foaf/0.1/knows>		<http://example/carol> .
+
+<http://example/carol>	<http://xmlns.com/foaf/0.1/givenName> "Carol" .
+<http://example/carol>	<http://xmlns.com/foaf/0.1/familyName> "Smith" .
+<http://example/carol>	<http://xmlns.com/foaf/0.1/mbox>       <mailto:carol@gmail.com> .
+<http://example/carol>	<http://xmlns.com/foaf/0.1/salary>		"2000"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example/carol>	<http://xmlns.com/foaf/0.1/height>		"155.5"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example/carol>	<http://xmlns.com/foaf/0.1/knows>		<http://example/bob> .
+<http://example/carol>	<http://xmlns.com/foaf/0.1/knows>		<http://example/david> .
+
+<http://example/david>  <http://xmlns.com/foaf/0.1/givenName> "David" .
+<http://example/david>	<http://xmlns.com/foaf/0.1/familyName> "Williams" .
+<http://example/david>	<http://xmlns.com/foaf/0.1/mbox>       <mailto:david_Williams@microsoft.com> .
+<http://example/david>	<http://xmlns.com/foaf/0.1/salary>		"10000"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example/david>	<http://xmlns.com/foaf/0.1/height>		"178.0"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example/david>	<http://xmlns.com/foaf/0.1/knows>		<http://example/carol> .
+<http://example/david>	<http://xmlns.com/foaf/0.1/knows>		<http://example/alice> .
+
+<http://example/ev1>	<http://example/at>	"2023-05-01T10:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example/ev2>	<http://example/at>	"2021-12-31T23:59:59"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example/ev3>	<http://example/at>	"2024-02-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://example/ev1>	<http://example/score>	"3.5"^^<http://www.w3.org/2001/XMLSchema#double> .
+<http://example/ev2>	<http://example/score>	"-7"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example/ev3>	<http://example/score>	"12.25"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example/ev1>	<http://example/next>	<http://example/ev2> .
+<http://example/ev2>	<http://example/next>	<http://example/ev3> .
+<http://example/ev3>	<http://example/next>	<http://example/ev1> .
+<http://example/ev1>	<http://example/label>	"first"@en .
+<http://example/ev2>	<http://example/flag>	"true"^^<http://www.w3.org/2001/XMLSchema#boolean> .

@@ -1,0 +1,9 @@
+project: savantenvs/gStore
+target: zip_upload
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/zip_upload/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_zip_upload
+    libfuzzer: true
+    timeout: 10

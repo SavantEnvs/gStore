@@ -1,0 +1,1 @@
+select (shortestPath(<http://example/ev1>, <http://example/ev3>, true, {<http://example/next>}) AS ?x) where {}

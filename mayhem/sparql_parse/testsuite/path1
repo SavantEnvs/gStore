@@ -1,0 +1,1 @@
+select (kHopReachable(<http://example/ev1>, <http://example/ev3>, true, 2, {<http://example/next>}) AS ?x) where {}

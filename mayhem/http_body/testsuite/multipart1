@@ -1,0 +1,12 @@
+----WebKitFormBoundary7MA4YWxkTrZu0gW
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="username"
+
+root
+------WebKitFormBoundary7MA4YWxkTrZu0gW
+Content-Disposition: form-data; name="file"; filename="small.nt"
+Content-Type: application/octet-stream
+
+<a> <b> <c> .
+
+------WebKitFormBoundary7MA4YWxkTrZu0gW--

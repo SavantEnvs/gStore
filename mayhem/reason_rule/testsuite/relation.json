@@ -1,0 +1,1 @@
+{"rulename":"r2","type":1,"logic":0,"conditions":[{"patterns":[{"subject":"?x","predicate":"<contain>","object":"?y"}]},{"patterns":[{"subject":"?y","predicate":"<contain>","object":"?z"}],"filters":["?z != ?x","isIRI(?z)"]}],"return":{"source":"?x","target":"?z","label":"grandChild"}}

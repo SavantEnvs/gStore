@@ -1,0 +1,1 @@
+{"rulename":"r1","type":0,"logic":0,"conditions":[{"patterns":[{"subject":"?x","predicate":"<contain>","object":"?y"}],"filters":["?y != <node0>"]}],"return":{"source":"?x","label":"hasChild","value":"\"yes\""}}
